@@ -13,9 +13,9 @@
 
   <!-- Social Badges -->
   [![Visits Badge](https://komarev.com/ghpvc/?username=hung20187237&label=Profile%20views&color=red&style=for-the-badge)](https://github.com/hung20187237)
-  <a href="https://www.facebook.com/tranduchung308" target="_blank"><img align="center" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Facebook/facebook2.svg" alt="Tran Duc Hung | Facebook" /></a>
-  <a href="https://linkedin.com/in/tranduchung308" target="_blank"><img align="center" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin2.svg" alt="Tran Duc Hung | Linkedin" /></a>
-  <a href="https://github.com/hung20187237" target="_blank"><img align="center" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github2.svg" alt="Tran Duc Hung | GitHub" /></a>
+  <a href="https://www.facebook.com/tranduchung308" target="_blank"><img align="center" src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" alt="Tran Duc Hung | Facebook" /></a>
+  <a href="https://linkedin.com/in/tranduchung308" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="Tran Duc Hung | Linkedin" /></a>
+  <a href="https://github.com/hung20187237" target="_blank"><img align="center" src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="Tran Duc Hung | GitHub" /></a>
 
 </div>
 
@@ -51,6 +51,24 @@ I am a passionate **Full-Stack Developer** with a strong focus on building moder
 
 <br/>
 
+<br/>
+
+<h3>📊 Weekly development breakdown</h3>
+
+<!-- This section will be auto-updated by WakaTime Action -->
+<!-- 
+START_SECTION:waka
+-->
+```txt
+No WakaTime data available.
+Please set up the WakaTime GitHub Action to populate this section.
+```
+<!-- 
+END_SECTION:waka
+-->
+
+<br/>
+
 <details>
   <summary align="center">
     <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width ="25"> &ensp;
@@ -62,18 +80,18 @@ I am a passionate **Full-Stack Developer** with a strong focus on building moder
   <div align="center">
     <span>
       <a href="https://github.com/hung20187237">
-        <img width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hung20187237&langs_count=8&layout=compact&theme=tokyonight&border_radius=10&hide_border=true" alt="top langs" />
+        <img width="330" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=hung20187237&langs_count=8&layout=compact&theme=tokyonight&border_radius=10&hide_border=true" alt="top langs" />
       </a>
     </span>
     <span>
       <a href="https://github.com/hung20187237">
-        <img width="410" src="https://github-readme-stats.vercel.app/api?username=hung20187237&count_private=true&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true&border_radius=10" alt="readme stats" />
+        <img width="410" src="https://github-readme-stats-salesp07.vercel.app/api?username=hung20187237&count_private=true&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true&border_radius=10" alt="readme stats" />
       </a>
     </span>
     <!-- Hosted on separate service, might need configuration, but standard usage: -->
     <span>
         <a href="https://github.com/hung20187237">
-            <img width="430" src="https://github-readme-streak-stats.herokuapp.com/?user=hung20187237&count_private=true&theme=tokyonight&hide_border=true&border_radius=10" alt="streak stats"/>
+            <img width="430" src="https://streak-stats.demolab.com?user=hung20187237&count_private=true&theme=tokyonight&hide_border=true&border_radius=10" alt="streak stats"/>
         </a>
     </span>
   </div>
