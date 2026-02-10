@@ -23,8 +23,10 @@ I am a passionate **Full-Stack Developer** with a strong focus on building moder
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hung20187237&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Hung's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hung20187237&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+
+[![Hung's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hung20187237&show_icons=true&theme=tokyonight)](https://github.com/hung20187237)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hung20187237&layout=compact&theme=tokyonight)](https://github.com/hung20187237)
+
 </div>
 
 ---
